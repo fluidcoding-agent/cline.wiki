@@ -1,0 +1,101 @@
+# WIP
+
+## 1. 구체적인 디자인 스펙 (Visual Specifications)
+- 정확한 크기: 400px 너비, 높이 자동 조정
+- 색상 코드: rgba(0,0,0,0.3), #ffffff, #2c3036, #ff4337 등 구체적 색상값
+- 타이포그래피: 16px, 14px, 12px 등 폰트 크기와 line-height
+- 간격: 12px, 20px, 16px 등 구체적인 패딩/마진 값
+- 테두리: 4px 둥근 모서리, 1px 보더 등
+
+## 2. 기술적 구현 세부사항 (Technical Implementation)
+- 사용할 라이브러리: shadcn/ui, lucide-react 아이콘
+- 컴포넌트 명시: Dialog, DialogContent, Button 등
+- 개발 언어: TypeScript React 명시
+- 스타일링 방법: Tailwind CSS + style 속성 조합
+
+## 3. 기능적 요구사항 (Functional Requirements)
+- 클립보드 복사: navigator.clipboard.writeText 구체적 API
+- 토스트 알림: 복사 성공 피드백
+- 상태 관리: 모달 열기/닫기, 복사 상태
+- 접근성: a11y 고려사항
+
+## 4. 실행 환경 및 제약사항 (Environment & Constraints)
+- 운영체제: Windows PowerShell 환경
+- 명령어 구분자: `;` 사용
+- 작업 경로: 구체적 디렉토리 지정
+- 반응형: 모바일 대응
+
+## 5. 완성도 요구사항 (Completeness Requirements)
+- 즉시 실행 가능: "바로 사용할 수 있는 완성된 코드"
+- 설치 가이드: 필요한 패키지 설치 명령어
+- 실제 데이터: 예시 URL 포함
+
+## 6. 품질 보증 (Quality Assurance)
+- 정확성: "원본 HTML과 정확히 일치"
+- 일관성: 색상, 크기 등의 일관된 적용
+- 완전성: 누락 없는 모든 기능 구현
+
+## 7. 구현 제약사항 (Implementation Constraints)
+- 중요한 정렬 제약사항 : shadcn/ui Dialog 컴포넌트는 기본적으로 중앙 정렬을 적용
+    - 예시
+        - 모든 텍스트는 기본적으로 좌측 정렬 (중앙 정렬 금지)
+        - 설정 링크와 URL 텍스트는 반드시 좌측 정렬 (`text-align: left`)
+        - 푸터는 우측 정렬 (`justify-content: flex-end`)
+        - 버튼 내부 텍스트만 중앙 정렬
+        - Dialog 컴포넌트의 기본 중앙 정렬을 무시하고 원본과 동일하게 좌측 정렬 적용
+- 기존 스펙의 정렬 정보 보강
+    - 예시
+        - 설정 링크: #515e94 (파란색), 밑줄 → #515e94 (파란색), 밑줄, 좌측 정렬
+        - URL 텍스트: #515e94, 밑줄, 말줄임 처리 → #515e94, 밑줄, 말줄임 처리, 좌측 정렬
+        - 닫기 버튼: 28px 높이, line-height 28px, 14px 텍스트, #384047 색상 → 28px 높이, line-height 28px, 14px 텍스트, #384047 색상, 중앙 정렬
+
+## 8. 환경 호환성 및 문제 해결 (Environment Compatibility & Troubleshooting)
+- 패키지 버전 충돌 해결
+- 설정 파일 템플릿 제공
+- 단계별 환경 구성 가이드
+- 일반적인 오류 예방 및 해결책
+- 베타/실험적 기능 사용 시 주의사항
+<details>
+<summary>추가된 필수 개선 요소</summary>
+
+1. 환경 호환성 문제 진단 및 해결 (Environment Compatibility)
+    ```markdown
+    **중요: Tailwind CSS v4 호환성 문제 해결**
+
+    현재 프로젝트에 Tailwind CSS v4가 설치되어 있어 PostCSS 에러가 발생합니다.
+    ```
+2. 단계별 문제 해결 가이드 (Step-by-step Troubleshooting
+    - 1단계: 문제가 되는 패키지 제거 및 안정 버전 설치
+    - 2단계: 의존성 컴포넌트 설치
+    - 3단계: 설정 파일 검증
+    - 4단계: CSS 파일 검증
+3. 구체적인 설정 파일 내용 제공 (Configuration Templates)
+    - tailwind.config.js 전체 내용
+    - postcss.config.js 전체 내용
+    - src/index.css 또는 src/globals.css 전체 내용
+4. 버전 호환성 명시 (Version Compatibility)
+    ```bash
+    # 안정적인 Tailwind v3 설치
+    npm install -D tailwindcss@^3.4.0 postcss autoprefixer
+
+    **중요: 반드시 Tailwind CSS v4를 v3로 다운그레이드한 후 작업을 시작해주세요. 
+    v4는 아직 베타 버전이며 PostCSS 호환성 문제가 있습니다.**
+    ```
+5. 추가 컴포넌트 요구사항 (Additional Component Requirements)
+    ```markdown
+    **사용할 shadcn/ui 컴포넌트:**
+    - Toast (복사 성공 알림용) ← 새로 추가
+    ```
+
+</details>
+
+## 9. 완전한 재현성 보장 (Complete Reproducibility Assurance)
+- 포함 내용:
+    - 빈 프로젝트부터 시작하는 전체 워크플로우
+    - 실제 데이터 (아이콘, 이미지, 설정 파일 등) 제공
+    - 검증 단계 포함
+    - 픽셀 퍼펙트 구현을 위한 구체적 데이터
+- 예시:
+    - "Base64 인코딩된 실제 이미지 데이터 제공"
+    - "프로젝트 생성부터 실행까지 전체 명령어 시퀀스"
+    - "각 단계별 검증 방법 제시"
