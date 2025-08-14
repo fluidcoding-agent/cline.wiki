@@ -62,4 +62,5 @@
 `+++++++ REPLACE`
 
 6. 결과 생성 완료
+
 <img width="576" height="419" alt="image" src="https://github.com/user-attachments/assets/7ccc4ba1-f6d2-45d3-9e9e-65877135967c" />
