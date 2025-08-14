@@ -2,7 +2,8 @@
 ### 총 비용: $0.7988
 1. React Project 생성: O
 2. Tailwind CSS v3 설치: O
-3. shadcn/ui 설치: X, cline이 shadcn/ui를 수동 설치함
+3. shadcn/ui 설치: X
+* cline이 shadcn/ui를 수동 설치함
 `PS C:\qwen_agent> cd my-project; npx shadcn@latest init`
 `✔ Preflight checks.`
 `✖ Verifying framework.`
