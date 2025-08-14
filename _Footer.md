@@ -72,3 +72,4 @@
 * shadcn/ui 컴포넌트 경로 수정 지침 추가: `src/components/ui/button.tsx`, `src/components/ui/dialog.tsx`, `src/components/ui/toast.tsx` 파일에서 `@/lib/utils` 경로를 사용하도록 안내
 * TypeScript 경로 매핑 설정: `tsconfig.json`에 baseUrl과 paths 설정을 추가하여 절대 경로를 사용할 수 있도록 함
 
+8. 수정된 Prompt로 재실행
