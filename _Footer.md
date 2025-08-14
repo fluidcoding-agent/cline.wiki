@@ -64,3 +64,10 @@
 6. 결과 생성 완료
 
 <img width="576" height="419" alt="image" src="https://github.com/user-attachments/assets/7ccc4ba1-f6d2-45d3-9e9e-65877135967c" />
+
+7. QWen용 prompt에 다음 내용 추가
+
+* - __누락된 종속성 설치 단계 추가__: `tailwindcss-animate`, `clsx`, `tailwind-merge`, `@radix-ui/react-icons`를 설치하는 명령어를 포함
+* - __shadcn/ui 컴포넌트 경로 수정 지침 추가__: `src/components/ui/button.tsx`, `src/components/ui/dialog.tsx`, `src/components/ui/toast.tsx` 파일에서 `@/lib/utils` 경로를 사용하도록 안내
+* - __TypeScript 경로 매핑 설정__: `tsconfig.json`에 baseUrl과 paths 설정을 추가하여 절대 경로를 사용할 수 있도록 함
+
