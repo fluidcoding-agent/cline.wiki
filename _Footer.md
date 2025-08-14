@@ -4,36 +4,37 @@
 2. Tailwind CSS v3 설치: O
 3. shadcn/ui 설치: X
 * cline이 shadcn/ui를 수동 설치함
-`PS C:\qwen_agent> cd my-project; npx shadcn@latest init`
-`✔ Preflight checks.`
-`✖ Verifying framework.`
 
-`We could not detect a supported framework at C:\qwen_agent\my-project.`
-`Visit https://ui.shadcn.com/docs/installation/manual to manually configure your project.`
-`Once configured, you can use the cli to add components.`
+> `PS C:\qwen_agent> cd my-project; npx shadcn@latest init`
+> `✔ Preflight checks.`
+> `✖ Verifying framework.`
 
-`PS C:\qwen_agent\my-project> cd "c:\qwen_agent"`
-`PS C:\qwen_agent> cd my-project; npm install @radix-ui/react-dialog @radix-ui/react-toast`
+> `We could not detect a supported framework at C:\qwen_agent\my-project.`
+> `Visit https://ui.shadcn.com/docs/installation/manual to manually configure your project.`
+> `Once configured, you can use the cli to add components.`
 
-`added 28 packages, and audited 1372 packages in 5s`
+> `PS C:\qwen_agent\my-project> cd "c:\qwen_agent"`
+> `PS C:\qwen_agent> cd my-project; npm install @radix-ui/react-dialog @radix-ui/react-toast`
 
-`269 packages are looking for funding`
-  `run `npm fund` for details`
+> `added 28 packages, and audited 1372 packages in 5s`
 
-`9 vulnerabilities (3 moderate, 6 high)`
+> `269 packages are looking for funding`
+>   `run `npm fund` for details`
 
-`To address all issues (including breaking changes), run:`
-  `npm audit fix --force`
+> `9 vulnerabilities (3 moderate, 6 high)`
 
-`Run `npm audit` for details.`
-`PS C:\qwen_agent\my-project> cd "c:\qwen_agent"`
-`PS C:\qwen_agent> ^C`
-`PS C:\qwen_agent> cd my-project; npx shadcn@latest add dialog button toast`
-`√ You need to create a components.json file to add components. Proceed? ... yes`
+> `To address all issues (including breaking changes), run:`
+>   `npm audit fix --force`
 
-`We could not detect a supported framework at C:\qwen_agent\my-project.`
-`Visit https://ui.shadcn.com/docs/installation/manual to manually configure your project.`
-`Once configured, you can use the cli to add components.`
+> `Run `npm audit` for details.`
+> `PS C:\qwen_agent\my-project> cd "c:\qwen_agent"`
+> `PS C:\qwen_agent> ^C`
+> `PS C:\qwen_agent> cd my-project; npx shadcn@latest add dialog button toast`
+> `√ You need to create a components.json file to add components. Proceed? ... yes`
+
+> `We could not detect a supported framework at C:\qwen_agent\my-project.`
+> `Visit https://ui.shadcn.com/docs/installation/manual to manually configure your project.`
+> `Once configured, you can use the cli to add components.`
 
 4. npm start시 Failed to compile.
 <img width="700" height="500" alt="image" src="https://github.com/user-attachments/assets/ee4c651d-c783-4496-a46d-3ea262430bcc" />
@@ -63,11 +64,11 @@
 
 6. 결과 생성 완료
 
-<img width="576" height="419" alt="image" src="https://github.com/user-attachments/assets/7ccc4ba1-f6d2-45d3-9e9e-65877135967c" />
+<img width="576" height="419" alt="image" src="https://github.com/user-attachments/assets/7ccc4ba1-f6d2-45d3-9e9e-65877135967c"/>
 
 7. QWen용 prompt에 다음 내용 추가
 
-* - __누락된 종속성 설치 단계 추가__: `tailwindcss-animate`, `clsx`, `tailwind-merge`, `@radix-ui/react-icons`를 설치하는 명령어를 포함
-* - __shadcn/ui 컴포넌트 경로 수정 지침 추가__: `src/components/ui/button.tsx`, `src/components/ui/dialog.tsx`, `src/components/ui/toast.tsx` 파일에서 `@/lib/utils` 경로를 사용하도록 안내
-* - __TypeScript 경로 매핑 설정__: `tsconfig.json`에 baseUrl과 paths 설정을 추가하여 절대 경로를 사용할 수 있도록 함
+* 누락된 종속성 설치 단계 추가: `tailwindcss-animate`, `clsx`, `tailwind-merge`, `@radix-ui/react-icons`를 설치하는 명령어를 포함
+* shadcn/ui 컴포넌트 경로 수정 지침 추가: `src/components/ui/button.tsx`, `src/components/ui/dialog.tsx`, `src/components/ui/toast.tsx` 파일에서 `@/lib/utils` 경로를 사용하도록 안내
+* TypeScript 경로 매핑 설정: `tsconfig.json`에 baseUrl과 paths 설정을 추가하여 절대 경로를 사용할 수 있도록 함
 
