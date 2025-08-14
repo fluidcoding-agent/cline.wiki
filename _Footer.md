@@ -36,7 +36,7 @@
 `Once configured, you can use the cli to add components.`
 
 *npm start시 Failed to compile.
-<img width="1847" height="1004" alt="image" src="https://github.com/user-attachments/assets/ee4c651d-c783-4496-a46d-3ea262430bcc" />
+<img width="700" height="500" alt="image" src="https://github.com/user-attachments/assets/ee4c651d-c783-4496-a46d-3ea262430bcc" />
 
 
 2. prompt-v8
