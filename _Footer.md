@@ -39,26 +39,26 @@
 
 5. cline이 해당 에러 수정 실행
 1) 누락된 항목 재설치 진행
-Cline wants to execute this command:
+`Cline wants to execute this command:`
 
-```shell
-cd my-project; npm install tailwindcss-animate clsx tailwind-merge
-```
+````shell`
+`cd my-project; npm install tailwindcss-animate clsx tailwind-merge`
+`````
 2) dialog.tsx와 toast.tsx 파일의 import 경로 수정
 
-------- SEARCH
-import { cn } from "../lib/utils";
-=======
-import { cn } from "../../lib/utils";
-+++++++ REPLACE
+`------- SEARCH`
+`import { cn } from "../lib/utils";`
+`=======`
+`import { cn } from "../../lib/utils";`
+`+++++++ REPLACE`
 
 3) toast.tsx 파일의 import 경로 수정
 
-------- SEARCH
-import { cn } from "../lib/utils";
-=======
-import { cn } from "../../lib/utils";
-+++++++ REPLACE
+`------- SEARCH`
+`import { cn } from "../lib/utils";`
+`=======`
+`import { cn } from "../../lib/utils";`
+`+++++++ REPLACE`
 
 6. 결과 생성 완료
 <img width="576" height="419" alt="image" src="https://github.com/user-attachments/assets/7ccc4ba1-f6d2-45d3-9e9e-65877135967c" />
