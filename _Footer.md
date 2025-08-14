@@ -1,9 +1,8 @@
-# Qwen-3-Coder
-1. prompt-v7
-* 총 비용:
-* React Project 생성: O
-* Tailwind CSS v3 설치: O
-* shadcn/ui 설치: cline이 shadcn/ui를 수동 설치함
+## [Qwen-3-Coder] prompt-v7
+### 총 비용: $0.7988
+1. React Project 생성: O
+2. Tailwind CSS v3 설치: O
+3. shadcn/ui 설치: X, cline이 shadcn/ui를 수동 설치함
 `PS C:\qwen_agent> cd my-project; npx shadcn@latest init`
 `✔ Preflight checks.`
 `✖ Verifying framework.`
@@ -35,9 +34,31 @@
 `Visit https://ui.shadcn.com/docs/installation/manual to manually configure your project.`
 `Once configured, you can use the cli to add components.`
 
-*npm start시 Failed to compile.
+4. npm start시 Failed to compile.
 <img width="700" height="500" alt="image" src="https://github.com/user-attachments/assets/ee4c651d-c783-4496-a46d-3ea262430bcc" />
 
+5. cline이 해당 에러 수정 실행
+1) 누락된 항목 재설치 진행
+Cline wants to execute this command:
 
-2. prompt-v8
-3. prompt-final 
+```shell
+cd my-project; npm install tailwindcss-animate clsx tailwind-merge
+```
+2) dialog.tsx와 toast.tsx 파일의 import 경로 수정
+
+------- SEARCH
+import { cn } from "../lib/utils";
+=======
+import { cn } from "../../lib/utils";
++++++++ REPLACE
+
+3) toast.tsx 파일의 import 경로 수정
+
+------- SEARCH
+import { cn } from "../lib/utils";
+=======
+import { cn } from "../../lib/utils";
++++++++ REPLACE
+
+6. 결과 생성 완료
+<img width="576" height="419" alt="image" src="https://github.com/user-attachments/assets/7ccc4ba1-f6d2-45d3-9e9e-65877135967c" />
