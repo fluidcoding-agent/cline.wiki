@@ -1,3 +1,22 @@
+## [Qwen-3-Coder] qwen3-coder_prompt_based_on_sonnet4
+### 총 비용: $0.7988
+1. React Project 생성: O
+2. Tailwind CSS v4 설치: O
+3. shadcn/ui 설치: O
+4. npm run dev: Console Error 발생
+<img width="1229" height="812" alt="image" src="https://github.com/user-attachments/assets/d79dfd73-eea2-406a-a48d-c1df0fca24df" />
+4-1. Cline에서 이슈 파악
+1) A Tailwind CSS error about an unknown utility class `border-border`
+2) An accessibility warning about DialogContent requiring a DialogTitle
+4-2. Cline에서 에러 수정 진행
+1) globals.css file to fix the Tailwind CSS issue, and then I'll update the share-modal.tsx file to add a DialogTitle for accessibility.
+2) 
+
+* PS C:\qwen_agent_final> cd my-project && npx shadcn@latest init
+위치 줄:1 문자:15
++ cd my-project && npx shadcn@latest init
+'&&' 토큰은 이 버전에서 올바른 문 구분 기호가 아닙니다.
+
 ## [Qwen-3-Coder] prompt-v7
 ### 총 비용: $0.7988
 1. React Project 생성: O
