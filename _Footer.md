@@ -27,12 +27,6 @@ Let me update the globals.css file to properly define all the custom colors for 
 5. 결과 화면
 <img width="518" height="380" alt="image" src="https://github.com/user-attachments/assets/f8e9da92-1fb3-472b-b3e8-0eaa6560b2ff" />
 
-
-* PS C:\qwen_agent_final> cd my-project && npx shadcn@latest init
-위치 줄:1 문자:15
-+ cd my-project && npx shadcn@latest init
-'&&' 토큰은 이 버전에서 올바른 문 구분 기호가 아닙니다.
-
 ## [Qwen-3-Coder] prompt-v7
 ### 총 비용: $0.7988
 1. React Project 생성: O
