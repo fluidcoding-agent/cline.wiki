@@ -36,6 +36,43 @@ Next.js App Router에서 React Hook을 사용하려면 "use client" 지시문을
 shared-link-modal.tsx 파일과 page.tsx 파일에 이 지시문을 추가하겠습니다.
 이제 page.tsx 파일에도 이 지시문을 추가하겠습니다.
 
+3) Run에서 에러
+<img width="1253" height="846" alt="image" src="https://github.com/user-attachments/assets/bb295034-a0d9-4a1e-a574-d1ccec4b655f" />
+접근성 문제를 해결하기 위해 DialogTitle 컴포넌트를 추가해야 합니다. shadcn/ui Dialog 컴포넌트에서 DialogTitle을 사용하여 모달 제목을 스크린 리더 사용자에게 제공해야 합니다. 먼저 Dialog 컴포넌트에서 DialogTitle을 가져오고, 모달 제목을 추가하겠습니다.
+
+모든 작업이 완료되었습니다. 다음과 같은 내용을 구현했습니다:
+
+1. __설정 확인 및 커스터마이징__:
+
+   - `postcss.config.js` 파일 확인
+   - `tailwind.config.js` 파일 업데이트 및 Samsung 폰트 추가
+
+2. __CSS 파일 설정__:
+
+   - `src/app/globals.css` 파일을 요청된 내용으로 교체
+   - Tailwind CSS v4 호환성을 위한 수정사항 적용
+
+3. __React 컴포넌트 구현__:
+
+   - `SharedLinkModal` 컴포넌트 구현 (shadcn/ui Dialog 컴포넌트 사용)
+   - 모든 요구사항에 맞춘 스타일 및 클래스 적용
+   - 클립보드 복사 기능 구현 (navigator.clipboard.writeText 사용)
+   - Toast 알림 구현 (sonner 사용)
+   - 접근성 고려 (a11y-hidden 클래스, aria-label 등)
+
+4. __페이지 구현__:
+
+   - `page.tsx` 파일에 모달을 사용하는 예제 페이지 추가
+
+5. __Next.js App Router 호환성__:
+
+   - "use client" 지시문을 추가하여 클라이언트 컴포넌트로 설정
+
+6. __접근성 개선__:
+
+   - DialogTitle 컴포넌트를 추가하여 스크린 리더 사용자에게 제목 제공
+   - 시각적으로는 기존 제목을 유지하고, 스크린 리더용 제목은 숨김 처리
+
 ## [Qwen-3-Coder] qwen3-coder_prompt_based_on_sonnet4
 ### 총 비용: $1.0747
 1. React Project 생성: O
