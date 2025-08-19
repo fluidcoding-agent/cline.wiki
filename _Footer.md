@@ -1,5 +1,5 @@
 ## [Qwen-3-Coder] 환경설정 프롬프트 분리
-### 환경설정: 총 비용: $1.0747
+### 환경설정: 총 비용: $0.0925
 1. React Project 생성: O
 2. Tailwind CSS v4 설치: O
 3. shadcn/ui 설치: O
