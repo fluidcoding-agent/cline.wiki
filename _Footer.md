@@ -14,7 +14,24 @@
 <img width="500" height="200" alt="image" src="https://github.com/user-attachments/assets/68e20216-00c9-4f28-9f31-5c8a67ca06c7" />
 
 ### 실제 코딩
-1. 
+- 1단계: 설정 확인 및 커스터마이징
+- A. 기본 설정 파일 확인
+- B. 삼성 폰트 추가
+- 2단계: CSS 파일 설정
+- 3단계: 개발 서버 실행 테스트
+- A. React 컴포넌트 구현 
+
+1) CSS 파일 설정시 에러:
+<img width="1299" height="589" alt="image" src="https://github.com/user-attachments/assets/f2343f73-84b3-466a-a506-ad41bceb55d5" />
+`tailwindcss-animate` 플러그인이 설치되어 있지 않은 것 같습니다. 이 플러그인을 설치하겠습니다. 또한, `outline-ring/50` 클래스 관련 오류도 있습니다. 이 부분도 수정하겠습니다.
+Cline wants to execute this command:
+```shell
+cd my-project; npm install tailwindcss-animate
+```
+
+outline-ring/50 클래스 관련 오류는 수정되었지만, 이제 bg-background 클래스 관련 오류가 발생하고 있습니다. 이는 Tailwind CSS v4에서 사용자 정의 유틸리티를 사용할 때 @reference 지시문이 필요하기 때문입니다. globals.css 파일에 @reference 지시문을 추가하겠습니다.
+
+Command Output
 
 ## [Qwen-3-Coder] qwen3-coder_prompt_based_on_sonnet4
 ### 총 비용: $1.0747
