@@ -3,9 +3,9 @@
 1. React Project 생성: O
 2. Tailwind CSS v4 설치: O
 3. shadcn/ui 설치: O
-<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/b910b052-0205-4cad-a1ba-e43b7cc75fa3" />
-<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/2573f0e6-c7c3-43c5-9e65-3cf549046d20" />
-<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/68e20216-00c9-4f28-9f31-5c8a67ca06c7" />
+<img width="500" height="200" alt="image" src="https://github.com/user-attachments/assets/b910b052-0205-4cad-a1ba-e43b7cc75fa3" />
+<img width="500" height="200" alt="image" src="https://github.com/user-attachments/assets/2573f0e6-c7c3-43c5-9e65-3cf549046d20" />
+<img width="500" height="200" alt="image" src="https://github.com/user-attachments/assets/68e20216-00c9-4f28-9f31-5c8a67ca06c7" />
 
 ### 실제 코딩
 1. 
