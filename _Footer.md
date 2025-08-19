@@ -1,3 +1,16 @@
+## [Qwen-3-Coder] 환경설정 프롬프트 분리
+### 환경설정: 총 비용: $1.0747
+1. React Project 생성: O
+2. Tailwind CSS v4 설치: O
+3. shadcn/ui 설치: O
+
+<img width="595" height="257" alt="image" src="https://github.com/user-attachments/assets/b910b052-0205-4cad-a1ba-e43b7cc75fa3" />
+<img width="572" height="304" alt="image" src="https://github.com/user-attachments/assets/2573f0e6-c7c3-43c5-9e65-3cf549046d20" />
+<img width="500" height="700" alt="image" src="https://github.com/user-attachments/assets/68e20216-00c9-4f28-9f31-5c8a67ca06c7" />
+
+### 실제 코딩
+1. 
+
 ## [Qwen-3-Coder] qwen3-coder_prompt_based_on_sonnet4
 ### 총 비용: $1.0747
 1. React Project 생성: O
