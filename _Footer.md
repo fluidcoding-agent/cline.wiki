@@ -31,7 +31,10 @@ cd my-project; npm install tailwindcss-animate
 
 outline-ring/50 클래스 관련 오류는 수정되었지만, 이제 bg-background 클래스 관련 오류가 발생하고 있습니다. 이는 Tailwind CSS v4에서 사용자 정의 유틸리티를 사용할 때 @reference 지시문이 필요하기 때문입니다. globals.css 파일에 @reference 지시문을 추가하겠습니다.
 
-Command Output
+2) 3단계에서 에러
+Next.js App Router에서 React Hook을 사용하려면 "use client" 지시문을 추가해야 합니다.
+shared-link-modal.tsx 파일과 page.tsx 파일에 이 지시문을 추가하겠습니다.
+이제 page.tsx 파일에도 이 지시문을 추가하겠습니다.
 
 ## [Qwen-3-Coder] qwen3-coder_prompt_based_on_sonnet4
 ### 총 비용: $1.0747
