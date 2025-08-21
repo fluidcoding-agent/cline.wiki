@@ -1,4 +1,24 @@
 # WIP
+## 참고) React 프로젝트 구조
+### Next.js Router 구조의 React App 렌더링 흐름
+1. Next.js 앱 시작
+2. layout.tsx 실행 (루트 레이아웃, 모든 페이지의 공통 레이아웃과 구조)
+3. globals.css 로드 (전역 스타일 적용, 애플리케이션 전체에 적용되는 스타일)
+4. page.tsx 렌더링 (홈페이지 내용, 루트 경로(/)에서 보여지는 페이지 컴포넌트)
+5. children 위치에 page.tsx 내용 삽입
+
+### Qwen3-Coder 프롬프트에 반드시 포함되야 하는 정보 (250821)
+#### global.css
+- 타겟 HTML과 지정된 스타일 코드 전체 포함 필요
+- Samsung 폰트관련 세팅 globals.css의 @theme` 섹션에 하도록 지시 (환경설정 프롬프트에 포함), Tailwind v4 부터는 tailwind.config.*을 별도로 생성하지 않음
+#### page.tsx: 
+- function Home() 구현 지시, 누락시 루트 경로에서 page.tsx 렌더링 이루어지지 않음
+- "use client" directive 사용 지시, 누락시 컴파일 과정에서 React Hooks관련 에러 발생
+- shareUrl에 assistant.samsungds.net 주소 정확히 지시, 원본 HTML에 주소가 있더라도 임의 주소를 넣는 현상 발생
+#### layout.tsx
+- Sonner Toaster component 구현 지시 필요, shadcn/ui에서 Toast 컴포넌트가 공식적으로 deprecated되고 Sonner로 대체됨
+
+***
 
 ## 1. 구체적인 디자인 스펙 (Visual Specifications)
 - 정확한 크기: 400px 너비, 높이 자동 조정
