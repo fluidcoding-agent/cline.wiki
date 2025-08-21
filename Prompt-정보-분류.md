@@ -17,6 +17,8 @@
 - shareUrl에 assistant.samsungds.net 주소 정확히 지시, 원본 HTML에 주소가 있더라도 임의 주소를 넣는 현상 발생
 #### layout.tsx
 - Sonner Toaster component 구현 지시 필요, shadcn/ui에서 Toast 컴포넌트가 공식적으로 deprecated되고 Sonner로 대체됨
+#### ShareModal.tsx
+DialogTitle관련 qwen3-coder-prompt.md에 ShareModal.tsx 관련 지시사항이 TypeScript로 있는데도   DialogTitle 누락 가끔씩 발생
 
 ***
 
