@@ -1,4 +1,9 @@
 # WIP
+##250828
+1. Compiled /_error in 1644ms
+<img width="964" height="332" alt="image" src="https://github.com/user-attachments/assets/c45d02fe-a236-46a3-a04c-6b7e50a3cd00" />
+<img width="1217" height="634" alt="image" src="https://github.com/user-attachments/assets/587bd079-7451-44f1-8760-558dea50cc7a" />
+
 ## 참고) React 프로젝트 구조
 ### Next.js Router 구조의 React App 렌더링 흐름
 1. Next.js 앱 시작
