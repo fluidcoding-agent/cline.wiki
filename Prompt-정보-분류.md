@@ -1,6 +1,11 @@
 # WIP
-##250828
-1. Compiled /_error in 1644ms
+## 250828, modal_title_inputplace-A_qwen3_coder_prompt
+
+1. 주석을 //로 달아서 오류 발생
+<img width="901" height="722" alt="image" src="https://github.com/user-attachments/assets/7c4a8749-f40d-40fb-8f60-c06f8dfa5d2f" />
+<img width="1058" height="489" alt="image" src="https://github.com/user-attachments/assets/3f7e5bf9-c47b-496d-adb3-bca0f05ade59" />
+<img width="1049" height="516" alt="image" src="https://github.com/user-attachments/assets/104b956d-ab3e-4cdb-b3d2-a509a9a45bb5" />
+
 <img width="964" height="332" alt="image" src="https://github.com/user-attachments/assets/c45d02fe-a236-46a3-a04c-6b7e50a3cd00" />
 <img width="1217" height="634" alt="image" src="https://github.com/user-attachments/assets/587bd079-7451-44f1-8760-558dea50cc7a" />
 
