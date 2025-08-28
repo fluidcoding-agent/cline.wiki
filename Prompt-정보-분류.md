@@ -1,6 +1,5 @@
 # WIP
 ## 250828, modal_title_inputplace-A_qwen3_coder_prompt
-
 1. 주석을 //로 달아서 오류 발생
 <img width="901" height="722" alt="image" src="https://github.com/user-attachments/assets/7c4a8749-f40d-40fb-8f60-c06f8dfa5d2f" />
 <img width="1058" height="489" alt="image" src="https://github.com/user-attachments/assets/3f7e5bf9-c47b-496d-adb3-bca0f05ade59" />
@@ -21,6 +20,7 @@
 
 ## 참고) React 프로젝트 구조
 ### Next.js Router 구조의 React App 렌더링 흐름
+목표: 'creating a React modal component using shadcn/ui'
 1. Next.js 앱 시작
 2. layout.tsx 실행 (루트 레이아웃, 모든 페이지의 공통 레이아웃과 구조)
 3. globals.css 로드 (전역 스타일 적용, 애플리케이션 전체에 적용되는 스타일)
