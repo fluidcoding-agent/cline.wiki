@@ -2,9 +2,9 @@
 ## 250828, modal_title_inputplace-A_qwen3_coder_prompt
 sonnet4로 구현 시도
 1. ModalTitleInputplaceA.tsx에서 Modal TableBody 구현 완료 실패
-<img width="1000" height="618" alt="image" src="https://github.com/user-attachments/assets/f4ada4cf-5dc4-40a2-bbc1-61cda24ea961" />
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/f4ada4cf-5dc4-40a2-bbc1-61cda24ea961" />
 Model Context 이슈로 파일을 한번에 구현하지 못함. 프롬프트에 파일 작성관련 상세 제약사항이 필요할 것으로 예상됨
-<img width="1053" height="407" alt="image" src="https://github.com/user-attachments/assets/cb08615f-2207-4f41-8423-2ae51a466e17" />
+<img width="1792" height="428" alt="image" src="https://github.com/user-attachments/assets/a2ce8f71-1e48-4cd1-959b-1aca89b04621" />
 
 2.Sonnet의 프로젝트 현황 정리
 1. Primary Request and Intent
