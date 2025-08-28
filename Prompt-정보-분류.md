@@ -15,7 +15,7 @@
 <img width="1889" height="847" alt="image" src="https://github.com/user-attachments/assets/2866ad15-e583-4320-81f7-9fdd1c12b545" />
 - 확인해 보니 global.css에 Samsung 폰트 외에 정확한 정보가 업데이트 된게 없음
 <img width="1054" height="790" alt="image" src="https://github.com/user-attachments/assets/a2d7f75e-2c3d-45dc-b4c1-eb65a41a7164" />
-- 최종적으로 global.css에 정확한 내용 업데이트 하지 못함. 재시도 진행
+- 최종적으로 global.css에 정확한 내용 업데이트 하지 못함. main modal.tsx 생성 실패. sonnet으로 재시도 진행
 
 
 ## 참고) React 프로젝트 구조
