@@ -1,4 +1,8 @@
 # WIP
+<img width="1511" height="937" alt="image" src="https://github.com/user-attachments/assets/b9d7bf7f-2ecc-4c9d-9bc6-18de28d67bd5" />
+- 타겟 HTML 코드의 경우 Modal 내부 표에 대한 Div 영역별 코드가 반복적으로 구성되어 있음. sonnet4로도 HTML을 React로 한번에 변환하지 못하는 것으로 확인됨
+- 영역별 표에 대한 레이아웃을 구분하고, Style 정보를 분리하여 Mutli-turn으로 구성된 Prompt로 작업을 지시하는 실험 진행 예정.
+
 ## 250828, modal_title_inputplace-A_qwen3_coder_prompt, sonnet4로 구현 시도
 1. ModalTitleInputplaceA.tsx에서 Modal TableBody 구현 완료 실패
 <img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/f4ada4cf-5dc4-40a2-bbc1-61cda24ea961" />
