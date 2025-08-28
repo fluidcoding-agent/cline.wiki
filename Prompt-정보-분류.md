@@ -9,8 +9,13 @@
 <img width="1217" height="634" alt="image" src="https://github.com/user-attachments/assets/587bd079-7451-44f1-8760-558dea50cc7a" />
 2. 주석 오류 해결했으나 root Home에서 Modal 렌더링 실패
 <img width="761" height="553" alt="image" src="https://github.com/user-attachments/assets/9584ef83-6b4e-4fb7-aa6f-0869c9b4f8ef" />
-1. Next.js root home (page.tsx)에 modal 관련 업데이트가 안되어 있음
-2. dialog.tsx에 Radix UI를 사용한 dialog/modal 컴포넌트가 구현되어 있으나, page.tsx에서 Dialog 컴포넌트를 import하지 못함
+- Next.js root home (page.tsx)에 modal 관련 업데이트가 안되어 있음
+- dialog.tsx에 Radix UI를 사용한 dialog/modal 컴포넌트가 구현되어 있으나, page.tsx에서 Dialog 컴포넌트를 import하지 못함
+<img width="2045" height="519" alt="image" src="https://github.com/user-attachments/assets/e098f35b-e353-4110-973d-6995ac8dd28b" />
+3. Modal 컴포넌트를 올바르게 불러오지 못함
+<img width="1889" height="847" alt="image" src="https://github.com/user-attachments/assets/2866ad15-e583-4320-81f7-9fdd1c12b545" />
+- 확인해 보니 global.css에 Samsung 폰트 외에 정확한 정보가 업데이트 된게 없음
+<img width="1054" height="790" alt="image" src="https://github.com/user-attachments/assets/a2d7f75e-2c3d-45dc-b4c1-eb65a41a7164" />
 
 ## 참고) React 프로젝트 구조
 ### Next.js Router 구조의 React App 렌더링 흐름
