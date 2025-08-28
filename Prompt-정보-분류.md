@@ -43,7 +43,6 @@ sonnet4로 구현 시도
 - dialog.tsx, button.tsx, sonner.tsx, table.tsx, select.tsx, input.tsx, checkbox.tsx all created by shadcn 
 - my-project/app/page.tsx (just read, needs "use client" directive) - Current content shows standard Next.js template with Image components and layout 
 - Must add "use client"; at top for React hooks usage in the modal component 
-***
 
 1. 주석을 //로 달아서 오류 발생
 <img width="901" height="722" alt="image" src="https://github.com/user-attachments/assets/7c4a8749-f40d-40fb-8f60-c06f8dfa5d2f" />
